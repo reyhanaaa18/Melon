@@ -1,0 +1,1 @@
+train head 0.5 init 0.2

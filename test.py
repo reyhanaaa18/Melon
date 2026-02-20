@@ -1,0 +1,3 @@
+data=('sakata')
+
+print(data)

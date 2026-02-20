@@ -1,0 +1,7 @@
+Class,Precision,Recall,F1-Score
+HoneyA,0.5,1.0,0.6666666666666666
+HoneyB,0.3333333333333333,1.0,0.5
+InthanonA,0.0,0.0,0.0
+InthanonB,0.0,0.0,0.0
+SakataA,0.0,0.0,0.0
+SakataB,1.0,1.0,1.0
